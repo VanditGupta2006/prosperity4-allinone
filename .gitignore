@@ -1,0 +1,34 @@
+# Generated files
+run.log
+run_p4.log
+run_mcbt/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node.js
+node_modules/
+
+# Rust
+target/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+rustup-init.exe
